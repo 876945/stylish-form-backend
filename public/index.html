@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Elements</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2>Responsive Stylish Form</h2>
+        <p>Fill out the form below and submit your information.</p>
+
+        <!-- ✅ Form connected to Node.js backend -->
+        <form action="/submit" method="post">
+            <h3>Text Box</h3>
+            <label>First name:</label>
+            <input type="text" name="firstname" placeholder="Enter first name" required><br>
+
+            <label>Last name:</label>
+            <input type="text" name="lastname" placeholder="Enter last name" required><br>
+
+            <h3>Password</h3>
+            <label>Password:</label>
+            <input type="password" name="pwd" placeholder="Enter password" required><br>
+
+            <h3>Gender</h3>
+            <label><input type="radio" name="sex" value="male" required> Male</label><br>
+            <label><input type="radio" name="sex" value="female"> Female</label><br>
+
+            <h3>Subjects</h3>
+            <label><input type="checkbox" name="subject" value="Computer Science"> Computer Science</label><br>
+            <label><input type="checkbox" name="subject" value="Hotel Management"> Hotel Management</label><br>
+
+            <h3>Username</h3>
+            <label>Username:</label>
+            <input type="text" name="user" placeholder="Enter username"><br>
+
+            <h3>Stream</h3>
+            <select name="Stream">
+                <option value="Science">Science</option>
+                <option value="Management">Management</option>
+                <option value="Humanities">Humanities</option>
+                <option value="Education">Education</option>
+            </select><br>
+
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+</body>
+</html>
